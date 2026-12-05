@@ -1,0 +1,2 @@
+[languages.python]
+interpreter = "/opt/miniconda3/envs/edu/bin/python"
